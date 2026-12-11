@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "diagram-maker-mcp"
+version = "0.1.0"
+description = "Diagram MCP server: lets Claude and other AI assistants turn Python classes, SQL tables and folders into Mermaid diagrams. Zero dependencies."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+keywords = ["mcp", "mcp-server", "model-context-protocol", "python", "ai-agents", "claude", "claude-code", "cursor", "developer-tools", "mermaid", "diagram", "er-diagram", "class-diagram", "visualization", "sql"]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/NHTanvir/diagram-maker-mcp"
+
+[project.scripts]
+diagram-maker-mcp = "diagram_maker_mcp:main"
+
+[tool.setuptools]
+py-modules = ["diagram_maker_mcp"]
